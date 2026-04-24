@@ -1,0 +1,36 @@
+{
+    "name": "audio-transcriber",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "db:generate": "drizzle-kit generate",
+        "db:migrate": "drizzle-kit migrate",
+        "db:seed": "tsx scripts/seed.ts"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.21.0",
+        "assemblyai": "^4.30.0",
+        "better-auth": "^1.6.9",
+        "dotenv": "^17.4.2",
+        "drizzle-orm": "^0.45.2",
+        "next": "^15.1.0",
+        "openai": "^6.34.0",
+        "postgres": "^3.4.5",
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^22.10.0",
+        "@types/react": "^19.0.0",
+        "@types/react-dom": "^19.0.0",
+        "autoprefixer": "^10.4.20",
+        "drizzle-kit": "^0.31.10",
+        "postcss": "^8.4.49",
+        "tailwindcss": "^3.4.17",
+        "tsx": "^4.19.2",
+        "typescript": "^5.7.3"
+    }
+}
